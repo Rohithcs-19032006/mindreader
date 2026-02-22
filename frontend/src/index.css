@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply antialiased transition-colors duration-300;
+}
+
+/* Light theme: boxes clearly visible for viewers */
+.glass {
+  @apply backdrop-blur-xl border;
+  background-color: rgba(255, 255, 255, 0.9);
+  border-color: rgba(79, 124, 172, 0.3);
+  box-shadow: 0 4px 24px rgba(79, 124, 172, 0.15);
+}
+.dark .glass {
+  background-color: rgba(255, 255, 255, 0.05);
+  border-color: rgba(255, 255, 255, 0.1);
+  box-shadow: none;
+}
+
+.gradient-text {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-calm-blue via-calm-green to-calm-purple;
+}

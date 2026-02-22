@@ -1,0 +1,58 @@
+export const ASSESSMENT_QUESTIONS = [
+  {
+    id: 'q1',
+    type: 'open',
+    text: 'How have you been feeling lately?',
+    placeholder: 'Describe your overall mood and feelings in a few words...',
+  },
+  {
+    id: 'q2',
+    type: 'scale',
+    text: 'Do you feel anxious often?',
+    min: 1,
+    max: 5,
+    labels: { 1: 'Rarely', 5: 'Very often' },
+  },
+  {
+    id: 'q3',
+    type: 'scale',
+    text: 'Are you experiencing sleep problems?',
+    min: 1,
+    max: 5,
+    labels: { 1: 'No issues', 5: 'Severe issues' },
+  },
+  {
+    id: 'q4',
+    type: 'scale',
+    text: 'Do you feel loss of interest in daily activities?',
+    min: 1,
+    max: 5,
+    labels: { 1: 'Not at all', 5: 'Very much' },
+  },
+  {
+    id: 'q5',
+    type: 'scale',
+    text: 'How often do you feel overwhelmed?',
+    min: 1,
+    max: 5,
+    labels: { 1: 'Rarely', 5: 'Almost always' },
+  },
+  {
+    id: 'q6',
+    type: 'multiple',
+    text: 'How would you describe your energy level?',
+    options: ['Very low', 'Low', 'Moderate', 'Good', 'Very high'],
+  },
+  {
+    id: 'q7',
+    type: 'multiple',
+    text: 'Do you have someone you can talk to when you feel down?',
+    options: ['Yes, regularly', 'Sometimes', 'Rarely', 'No one'],
+  },
+  {
+    id: 'q8',
+    type: 'open',
+    text: 'Is there anything specific that has been bothering you recently?',
+    placeholder: 'Optional – share what feels safe to mention...',
+  },
+];
